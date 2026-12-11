@@ -312,6 +312,17 @@ RFM analysis and K-Means clustering help identify different customer groups, whi
 By integrating both models into an interactive application, the project demonstrates how machine learning can support customer understanding, targeted marketing strategies, and product discovery in retail businesses.
 
 ---
+## 🚀 Live Application
+
+**Try the deployed application here:**
+
+[🌐 Open Shopper Spectrum – Live Demo](https://riavjwntmoig4pr7uymga8.streamlit.app/)
+
+The application is deployed using **Streamlit Community Cloud**.
+
+### Application Preview
+
+Explore customer segmentation, customer insights, and personalized product recommendations through the interactive application.
 
 **Project Name:** Shopper Spectrum  
 **Domain:** Data Science | Machine Learning | Retail Analytics  
